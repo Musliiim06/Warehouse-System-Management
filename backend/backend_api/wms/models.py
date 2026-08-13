@@ -78,3 +78,5 @@ class DockLine(models.Model):
 
     def __str__(self):
         return f"Линия {self.code} (Док {self.dock.code})"
+
+    #проверка
