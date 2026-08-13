@@ -1,0 +1,11 @@
+# Python & Django
+*.pyc
+__pycache__/
+backend/venv/
+*.sqlite3
+# IDE и настройки редакторов
+.vscode/
+.idea/
+# Системные файлы
+.DS_Store
+Thumbs.db
